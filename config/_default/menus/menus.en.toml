@@ -33,6 +33,11 @@
   weight = 30
 
 [[main]]
+  name = "Samples"
+  url = "/directus-ui/"
+  weight = 35
+
+[[main]]
   name = "Network"
   identifier = "network"
   pageRef = "/members"

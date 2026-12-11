@@ -60,4 +60,13 @@ and negative SMILES sets, supporting iterative structure-pattern discovery.
   <a class="btn btn-outline-primary" href="https://github.com/earth-metabolome-initiative/smarts-evolution"><i class="fab fa-github me-1"></i> GitHub</a>
 </div>
 {{< /card >}}
+
+{{< card title="Sample explorer" icon="fas vials" >}}
+Search the EMI field samples by sample, project or recorded taxon, and inspect each sample's linked identity and location. The data come from a daily snapshot of the EMI Directus database.
+
+<div class="d-flex flex-wrap gap-2 mt-3">
+  <a class="btn btn-primary" href="/directus-ui/">Open service</a>
+  <a class="btn btn-outline-primary" href="https://github.com/digital-botanical-gardens-initiative/directus-ui"><i class="fab fa-github me-1"></i> GitHub</a>
+</div>
+{{< /card >}}
 {{< /card-group >}}
