@@ -10,8 +10,8 @@ wikidata:
 thumbnail:
   url: /img/members/federico-brigante.jpeg
 popup: "Here I am"
-popupLat: 52.5127
-popupLong: 13.3992
+popupLat: 50.1058144
+popupLong: 14.3916745
 type: members
 modules: ["leaflet"]
 ---
