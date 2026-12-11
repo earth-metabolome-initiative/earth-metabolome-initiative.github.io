@@ -11,8 +11,8 @@ thumbnail:
   url: /img/members/simon-rerat.jpeg
 modules: ["leaflet"]
 popup: "Here I am"
-popupLat: 52.5127
-popupLong: 13.3992
+popupLat: 46.79342867764828
+popupLong: 7.155442693886024
 type: members
 ---
 
