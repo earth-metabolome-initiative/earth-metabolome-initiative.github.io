@@ -7,17 +7,18 @@
     Access-Control-Allow-Origin = '*'
     Content-Security-Policy = """
         base-uri 'self'; \
-        connect-src 'self' 'unsafe-inline' *.google-analytics.com *.analytics.google.com *.googletagmanager.com *.paypal.com *.paypalobjects.com https://www.paypal.com; \
+        child-src *.paypal.com *.paypalobjects.com; \
+        connect-src 'self' *.analytics.google.com *.google.com *.google-analytics.com *.googletagmanager.com https://tile.openstreetmap.org *.paypal.com *.paypalobjects.com; \
         default-src 'none'; \
-        font-src 'self' fonts.gstatic.com; \
+        font-src 'self' fonts.gstatic.com data:; \
         form-action 'self' *.paypal.com; \
-        frame-src player.cloudinary.com player.vimeo.com www.youtube-nocookie.com www.youtube.com; \
-        img-src 'self' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com data: *.imgix.net *.imagekit.io *.cloudinary.com i.vimeocdn.com i.ytimg.com tile.openstreetmap.org *.tile.openstreetmap.org *.paypal.com *.paypalobjects.com; \
+        frame-src *.googletagmanager.com player.cloudinary.com www.youtube-nocookie.com www.youtube.com *.paypal.com *.paypalobjects.com player.vimeo.com; \
+        img-src 'self' *.google-analytics.com *.googletagmanager.com googletagmanager.com ssl.gstatic.com www.gstatic.com data: *.imgix.net *.imagekit.io *.cloudinary.com i.ytimg.com *.paypal.com *.paypalobjects.com tile.openstreetmap.org i.vimeocdn.com; \
         manifest-src 'self'; \
         media-src 'self'; \
         object-src 'none'; \
-        script-src 'self' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com *.paypal.com *.paypalobjects.com https://www.paypal.com; \
-        style-src 'self' 'unsafe-inline' www.youtube.com *.paypal.com *.paypalobjects.com https://www.paypal.com; \
+        script-src 'self' *.google-analytics.com *.googletagmanager.com *.analytics.google.com googletagmanager.com tagmanager.google.com 'unsafe-inline' https://tile.openstreetmap.org *.paypal.com *.paypalobjects.com player.vimeo.com; \
+        style-src 'self' googletagmanager.com tagmanager.google.com fonts.googleapis.com 'unsafe-inline' www.youtube.com https://fonts.googleapis.com *.paypal.com *.paypalobjects.com; \
         """
     Permissions-Policy = 'geolocation=(), midi=(), sync-xhr=(), microphone=(), camera=(), magnetometer=(), gyroscope=(), fullscreen=(), payment=() '
     Referrer-Policy = 'strict-origin'

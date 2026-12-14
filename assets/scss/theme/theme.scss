@@ -996,6 +996,55 @@ nav.navbar {
   margin-top: 48px;
 }
 
+.emi-donate {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.emi-donate-choices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.emi-donate-choices legend {
+  margin-bottom: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.emi-donate-recurring {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 460px;
+}
+
+.emi-donate-other {
+  width: 9rem;
+}
+
+.emi-donate-paypal {
+  width: 100%;
+}
+
+.emi-donate-note {
+  margin: 0;
+  color: var(--emi-muted);
+  font-size: 0.9rem;
+}
+
+.emi-donate-status {
+  max-width: 560px;
+  margin: 0;
+}
+
 .emi-footer {
   color: rgba(255, 255, 255, 0.72);
   background: var(--emi-ink);

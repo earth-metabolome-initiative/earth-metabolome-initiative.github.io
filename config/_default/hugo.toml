@@ -148,10 +148,13 @@ home = ["HTML", "RSS", "REDIR", "netlify", "server"]
     path = "github.com/gethinode/hinode"
 
 [params.modules.hinode.csp]
-  style-src = ["'self'", "https://fonts.googleapis.com"]
-  script-src = ["'self'", "https://tile.openstreetmap.org", "https://www.paypal.com"]
-  connect-src = ["'self'", "https://tile.openstreetmap.org", "https://www.paypal.com"]
-  img-src = ["'self'", "data:"]
+  style-src = ["'self'", "'unsafe-inline'", "www.youtube.com", "https://fonts.googleapis.com", "*.paypal.com", "*.paypalobjects.com"]
+  script-src = ["'self'", "'unsafe-inline'", "https://tile.openstreetmap.org", "*.paypal.com", "*.paypalobjects.com"]
+  connect-src = ["'self'", "https://tile.openstreetmap.org", "*.paypal.com", "*.paypalobjects.com"]
+  img-src = ["'self'", "data:", "*.imgix.net", "*.imagekit.io", "*.cloudinary.com", "i.ytimg.com", "*.paypal.com", "*.paypalobjects.com"]
+  frame-src = ["player.cloudinary.com", "www.youtube-nocookie.com", "www.youtube.com", "*.paypal.com", "*.paypalobjects.com"]
+  child-src = ["*.paypal.com", "*.paypalobjects.com"]
+  form-action = ["'self'", "*.paypal.com"]
 
 [segments]
   [segments.headers]

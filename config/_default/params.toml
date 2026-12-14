@@ -174,3 +174,9 @@
 
 [links]
     hinode = "https://gethinode.com"
+
+# Live PayPal app and subscription plans. Local tests against the PayPal sandbox override them through the environment variables HUGO_PARAMS_DONATE_PAYPALCLIENTID, HUGO_PARAMS_DONATE_PAYPALMONTHLYPLANID and HUGO_PARAMS_DONATE_PAYPALYEARLYPLANID.
+[donate]
+    paypalClientId = "AUfDYvVNArnevt3xwVSqT_Ge-jtPhh31wvUTN_jpbvEcBY0By2xcq-MqNoXOT5H5dBpDP9kXmGarwFfK"
+    paypalMonthlyPlanId = "P-6P223076PL493812SNMQFAZY"
+    paypalYearlyPlanId = "P-9SX68783A2470971TNMQFA2A"
