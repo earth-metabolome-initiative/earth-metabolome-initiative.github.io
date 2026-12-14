@@ -34,7 +34,7 @@
 
   const renderButton = () => {
     window.paypal.Buttons({
-      style: { layout: 'vertical', color: 'gold', shape: 'rect', label: 'subscribe' },
+      style: { layout: 'vertical', color: 'gold', shape: 'rect', label: 'pay' },
       onInit: (data, actions) => {
         buttonActions = actions
         update()
@@ -50,13 +50,13 @@
         const reference = document.createElement('strong')
         reference.className = 'text-nowrap'
         reference.textContent = data.subscriptionID
-        showStatus('success', `Thank you! Your ${pending.frequency} gift of CHF ${pending.amount} is set up. PayPal reference: `, reference, '.')
+        showStatus('success', `Thank you for your support. Your ${pending.frequency} donation of CHF ${pending.amount} is set up. PayPal reference: `, reference, '.')
         status.focus()
       },
-      onCancel: () => showStatus('warning', 'PayPal was closed before you confirmed, so no gift was set up.'),
+      onCancel: () => showStatus('warning', 'The PayPal window was closed before confirmation. No donation was set up.'),
       onError: error => {
         console.error(error)
-        showStatus('danger', 'PayPal could not set up the gift. Please try again, or give once instead.')
+        showStatus('danger', 'PayPal could not set up your donation. Please try again, or make a one-time donation instead.')
       }
     }).render(root.querySelector('[data-emi-donate-paypal]'))
   }
@@ -74,7 +74,7 @@
     const script = document.createElement('script')
     script.src = `https://www.paypal.com/sdk/js?${parameters}`
     script.addEventListener('load', renderButton)
-    script.addEventListener('error', () => showStatus('danger', 'PayPal could not be loaded. Please try again later, or give once instead.'))
+    script.addEventListener('error', () => showStatus('danger', 'PayPal could not be loaded. Please try again later, or make a one-time donation instead.'))
     document.head.append(script)
   }
 
@@ -86,7 +86,7 @@
 
     const value = amount()
     amountError.hidden = value !== null
-    summary.textContent = value === null ? '' : `You give CHF ${value} every ${periods[frequency()]}.`
+    summary.textContent = value === null ? '' : `You will donate CHF ${value} every ${periods[frequency()]} until you cancel.`
     if (buttonActions) {
       if (value === null) {
         buttonActions.disable()
