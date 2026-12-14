@@ -1,8 +1,8 @@
 <div class="emi-donate" data-emi-donate data-paypal-client-id="{{ site.Params.donate.paypalClientId }}" data-paypal-monthly-plan="{{ site.Params.donate.paypalMonthlyPlanId }}" data-paypal-yearly-plan="{{ site.Params.donate.paypalYearlyPlanId }}">
   <fieldset class="emi-donate-choices" data-emi-donate-frequencies hidden>
-    <legend class="visually-hidden">How often would you like to give?</legend>
+    <legend class="visually-hidden">Donation frequency</legend>
     <input type="radio" class="btn-check" name="emi-donate-frequency" id="emi-donate-once" value="once" checked>
-    <label class="btn btn-outline-primary" for="emi-donate-once">Once</label>
+    <label class="btn btn-outline-primary" for="emi-donate-once">One-time</label>
     <input type="radio" class="btn-check" name="emi-donate-frequency" id="emi-donate-monthly" value="monthly">
     <label class="btn btn-outline-primary" for="emi-donate-monthly">Monthly</label>
     <input type="radio" class="btn-check" name="emi-donate-frequency" id="emi-donate-yearly" value="yearly">
@@ -15,14 +15,15 @@
     <form action="https://www.paypal.com/donate" method="post" target="_top">
       <input type="hidden" name="hosted_button_id" value="9YJE45KM6ENWU" />
       <button type="submit" style="background-color:#ab9639; color:white; padding:24px 48px; font-size:22px; border:none; border-radius:6px; cursor:pointer;">
-        Support us!<br>Donate with PayPal
+        Donate with PayPal
       </button>
     </form>
+    <p class="emi-donate-note">You choose the amount on the PayPal donation page.</p>
   </div>
 
   <div class="emi-donate-recurring" data-emi-donate-panel="recurring" hidden>
     <fieldset class="emi-donate-choices">
-      <legend>Amount in CHF</legend>
+      <legend>Amount (CHF)</legend>
       {{- range slice 10 50 100 }}
       <input type="radio" class="btn-check" name="emi-donate-amount" id="emi-donate-amount-{{ . }}" value="{{ . }}"{{ if eq . 10 }} checked{{ end }}>
       <label class="btn btn-outline-primary" for="emi-donate-amount-{{ . }}">{{ . }}</label>
@@ -32,10 +33,10 @@
       <input type="number" class="form-control emi-donate-other" data-emi-donate-other min="1" max="10000" step="1" inputmode="numeric" placeholder="CHF" aria-label="Other amount in CHF">
     </fieldset>
     <p class="emi-donate-summary" data-emi-donate-summary></p>
-    <p class="text-danger" role="alert" data-emi-donate-error hidden>Enter a whole amount between 1 and 10000 CHF.</p>
+    <p class="text-danger" role="alert" data-emi-donate-error hidden>Please enter a whole amount between CHF 1 and CHF 10,000.</p>
     <div class="emi-donate-paypal" data-emi-donate-paypal></div>
-    <p class="emi-donate-note">Monthly and yearly gifts support the EMI as a whole and need a PayPal account. If you don't have one, PayPal lets you create it with your card during payment. You can stop the gift anytime in your PayPal account.</p>
+    <p class="emi-donate-note">Monthly and yearly donations support the work of the EMI as a whole. They require a PayPal account, which you can create with a debit or credit card during checkout. You can cancel at any time in your PayPal account.</p>
   </div>
 
-  <noscript><p class="emi-donate-note">Monthly and yearly gifts need JavaScript. One-time gifts work without it.</p></noscript>
+  <noscript><p class="emi-donate-note">Monthly and yearly donations require JavaScript. One-time donations work without it.</p></noscript>
 </div>

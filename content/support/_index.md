@@ -1,32 +1,32 @@
 ---
 title: Support the EMI
+description: Donate to the Earth Metabolome Initiative and help document the chemistry of life on Earth.
 date: 2023-08-15
 #thumbnail:
 #    url: /img/river.jpg
 ---
 
-## Help Us Reveal and Preserve Earth’s Hidden Chemistry
+## Help reveal and preserve Earth's hidden chemistry
 
-At the Earth Metabolome Initiative, we believe that the molecular language of life — the chemistry inside every plant, microbe, and biome — is one of the planet’s greatest untapped treasures.
+Every plant, fungus, microbe, and animal produces a distinctive set of small molecules, its metabolome. These molecules shape how organisms communicate, defend themselves, and adapt to their environment, yet most of this chemical diversity remains undocumented.
 
-Our mission is bold, urgent, and entirely public:
+The Earth Metabolome Initiative (EMI) works to document the chemical diversity of life on Earth, make this knowledge openly available to all, and use it to help conserve biodiversity.
 
-- To document the world's chemodiversity, make this knowledge open to all, and use it to help conserve global biodiversity.
+## Our work
 
-From deep forests to desert soils, from botanical gardens to remote oceans, our team works to:
+- **Sample collections.** We build libraries of natural samples and chemicals from around the world.
+- **Chemical profiling.** We characterise metabolomes, the full set of molecules produced by living organisms, using mass spectrometry and other advanced analytical methods.
+- **Open data.** We maintain a free and open resource that scientists, educators, and conservationists can use to understand and protect life.
+- **A global network.** We train and connect researchers, students, and institutions worldwide.
+- **Conservation.** We inform the protection of ecosystems and help create new protected areas.
+- **Education.** We inspire the next generation to value chemodiversity, the hidden dimension of biodiversity.
 
-- 🌍 Build libraries of natural samples and chemicals from every corner of the Earth.
-- 🔬 Explore the metabolome — the full set of chemicals produced by living organisms — using advanced tools like mass spectrometry.
-- 💾 Establish a free and Open electronic ressource so that scientists, educators, and conservationists can use this knowledge to understand and protect life.
-- 🤝 Train and connect a global network of researchers, students, and institutions.
-- 🌳 Support conservation directly, by informing ecosystem protection and helping create new protected areas.
-- 📚 Inspire the next generation to value chemodiversity — the invisible, essential side of biodiversity.
+## Make a donation
 
-## 💚 Your Support Matters
+The EMI is a non-profit initiative and relies on donations to carry out fieldwork, maintain its data infrastructure, and keep its resources freely available to everyone. Every contribution, large or small, helps us map, share, and safeguard the chemistry of life on Earth.
 
-As a non-profit, we rely on donations to carry out fieldwork, maintain data infrastructure, and make our resources freely available to all.
-Every contribution — large or small — helps us map, share, and safeguard the chemistry of life on Earth.
+You can give once, or set up a monthly or yearly donation. All donations are processed by PayPal in Swiss francs (CHF).
 
 {{< paypal-dons >}}
 
-🙏 Thank you for believing in this work.
+Thank you for supporting the Earth Metabolome Initiative.
