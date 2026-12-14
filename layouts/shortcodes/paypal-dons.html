@@ -1,14 +1,41 @@
-<!-- <form action="https://www.paypal.com/donate" method="post" target="_top">
-<input type="hidden" name="hosted_button_id" value="9YJE45KM6ENWU" />
-<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
-<img alt="" border="0" src="https://www.paypal.com/en_CH/i/scr/pixel.gif" width="1" height="1" />
-</form> -->
+<div class="emi-donate" data-emi-donate data-paypal-client-id="{{ site.Params.donate.paypalClientId }}" data-paypal-monthly-plan="{{ site.Params.donate.paypalMonthlyPlanId }}" data-paypal-yearly-plan="{{ site.Params.donate.paypalYearlyPlanId }}">
+  <fieldset class="emi-donate-choices" data-emi-donate-frequencies hidden>
+    <legend class="visually-hidden">How often would you like to give?</legend>
+    <input type="radio" class="btn-check" name="emi-donate-frequency" id="emi-donate-once" value="once" checked>
+    <label class="btn btn-outline-primary" for="emi-donate-once">Once</label>
+    <input type="radio" class="btn-check" name="emi-donate-frequency" id="emi-donate-monthly" value="monthly">
+    <label class="btn btn-outline-primary" for="emi-donate-monthly">Monthly</label>
+    <input type="radio" class="btn-check" name="emi-donate-frequency" id="emi-donate-yearly" value="yearly">
+    <label class="btn btn-outline-primary" for="emi-donate-yearly">Yearly</label>
+  </fieldset>
 
-<div style="text-align: center;">
-  <form action="https://www.paypal.com/donate" method="post" target="_top">
-    <input type="hidden" name="hosted_button_id" value="9YJE45KM6ENWU" />
-    <button type="submit" style="background-color:#ab9639; color:white; padding:24px 48px; font-size:22px; border:none; border-radius:6px; cursor:pointer;">
-      Support us!<br>Donate with PayPal
-    </button>
-  </form>
+  <p class="alert emi-donate-status" role="status" tabindex="-1" data-emi-donate-status hidden></p>
+
+  <div data-emi-donate-panel="once">
+    <form action="https://www.paypal.com/donate" method="post" target="_top">
+      <input type="hidden" name="hosted_button_id" value="9YJE45KM6ENWU" />
+      <button type="submit" style="background-color:#ab9639; color:white; padding:24px 48px; font-size:22px; border:none; border-radius:6px; cursor:pointer;">
+        Support us!<br>Donate with PayPal
+      </button>
+    </form>
+  </div>
+
+  <div class="emi-donate-recurring" data-emi-donate-panel="recurring" hidden>
+    <fieldset class="emi-donate-choices">
+      <legend>Amount in CHF</legend>
+      {{- range slice 10 50 100 }}
+      <input type="radio" class="btn-check" name="emi-donate-amount" id="emi-donate-amount-{{ . }}" value="{{ . }}"{{ if eq . 10 }} checked{{ end }}>
+      <label class="btn btn-outline-primary" for="emi-donate-amount-{{ . }}">{{ . }}</label>
+      {{- end }}
+      <input type="radio" class="btn-check" name="emi-donate-amount" id="emi-donate-amount-other" value="other">
+      <label class="btn btn-outline-primary" for="emi-donate-amount-other">Other</label>
+      <input type="number" class="form-control emi-donate-other" data-emi-donate-other min="1" max="10000" step="1" inputmode="numeric" placeholder="CHF" aria-label="Other amount in CHF">
+    </fieldset>
+    <p class="emi-donate-summary" data-emi-donate-summary></p>
+    <p class="text-danger" role="alert" data-emi-donate-error hidden>Enter a whole amount between 1 and 10000 CHF.</p>
+    <div class="emi-donate-paypal" data-emi-donate-paypal></div>
+    <p class="emi-donate-note">Monthly and yearly gifts support the EMI as a whole and need a PayPal account. If you don't have one, PayPal lets you create it with your card during payment. You can stop the gift anytime in your PayPal account.</p>
+  </div>
+
+  <noscript><p class="emi-donate-note">Monthly and yearly gifts need JavaScript. One-time gifts work without it.</p></noscript>
 </div>
